@@ -25,16 +25,18 @@ button.btn-primary {
     border: none;
     border-radius: 60px;
     background: linear-gradient(45deg, #ffae70, #fe4b2f);
-    transition: transform 0.3s ease;
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
-button.btn-primary:hover{
-    background: rgb(255, 20, 20);
 
+button.btn-primary:hover {
+    background: rgb(255, 20, 20);
+    filter: drop-shadow(2px 4px 6px gray);
 }
 
 button.btn-primary:focus {
-   transform: scale(1.2);
+    transform: scale(1.2);
 }
+
 /* shared style end  */
 
 
@@ -66,4 +68,26 @@ p.hero-hero-description {
 
 .header-imagee img {
     max-width: 100%;
+    background-image: url(../images/shapes/Group\ 8450.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left top;
+
+
+}
+
+
+@media screen and (max-width:576px) {
+    header{
+        margin: 10px;
+    }
+    .header-container.m-w {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    h1.hero-header {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        margin-top: 1rem;
+    }
 }
