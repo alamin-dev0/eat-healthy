@@ -29,12 +29,13 @@ button.btn-primary {
 }
 
 button.btn-primary:hover {
-    background: rgb(255, 20, 20);
+    background: rgb(253 80 48);
     filter: drop-shadow(2px 4px 6px gray);
+    transform: scale(1.1);
 }
 
 button.btn-primary:focus {
-    transform: scale(1.2);
+    transform: scale(0.8);
 }
 
 /* shared style end  */
@@ -68,7 +69,7 @@ p.hero-hero-description {
 
 .header-imagee img {
     max-width: 100%;
-    background-image: url(../images/shapes/Group\ 8450.png);
+    /* background-image: url(../images/shapes/Group\ 8450.png); */
     background-repeat: no-repeat;
     background-size: cover;
     background-position: left top;
@@ -76,11 +77,58 @@ p.hero-hero-description {
 
 }
 
+/* header style end  */
+
+
+/* about section style  */
+#about-me {
+    background-image: url('../images/shapes/7.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 100px;
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 100px;
+}
+
+.about-image-container {
+    max-width: 338px;
+}
+
+.about-image-container img {
+    max-width: 100%;
+}
+
+h1.about-heading {
+    color: #707070;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 32px;
+}
+
+p.about-description {
+    color: #18191f;
+    font-size: 18px;
+    margin-bottom: 5rem;
+    line-height: 32px;
+}
+
+
+
+
+
+
+
 
 @media screen and (max-width:576px) {
-    header{
+    header {
         margin: 10px;
     }
+
     .header-container.m-w {
         grid-template-columns: repeat(1, 1fr);
     }
@@ -90,4 +138,37 @@ p.hero-hero-description {
         margin-bottom: 1rem;
         margin-top: 1rem;
     }
+
+    p.hero-hero-description {
+        font-size: 1rem;
+        margin-bottom: 10px;
+    }
+
+    .header-imagee {
+        margin-top: 20px;
+    }
+
+    .about-container {
+        gap: 50px;
+    }
+
+    .about-container.m-w {
+        grid-template-columns: repeat(1, 1fr);
+        margin: 10px;
+        padding-top: 10px;
+    }
+
+    .about-image-container {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    h1.about-heading {
+        margin-bottom: 15px;
+    }
+
+    p.about-description {
+        margin-bottom: 2.5rem;
+    }
+
 }
